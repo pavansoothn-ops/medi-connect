@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files (KEEP SECRETS SAFE!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads (user files)
+uploads/
+
+# Large binary files
+*.traineddata
+eng.traineddata
+
+# IDE
+.vscode/
+.idea/
